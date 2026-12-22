@@ -50,8 +50,8 @@ noun-header{position:fixed;inset:0 0 auto;z-index:20;display:block;height:var(--
 .util svg,.tools svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .wait body{visibility:hidden}
 .lang{position:relative}.util .lang{margin-left:12px}.util .lang::before{display:none}.util .lang+.find{margin-left:-24px}
-.util .lang>button{color:var(--ink)}.lang>button span{display:grid;place-items:center}
-.lang svg.globe{stroke-width:1.4;width:22px;height:22px}
+.lang>button span{display:grid;place-items:center}
+.lang svg.globe{stroke-width:.9;width:24px;height:24px}
 .lang ul{position:absolute;right:16px;top:calc(100% + 2px);z-index:5;min-width:132px;padding:6px 0;background:#fff;border:1px solid var(--line);border-radius:4px;box-shadow:0 10px 24px rgb(36 23 17/.16)}
 .util .lang li button,.tools .lang li button{display:flex;justify-content:space-between;align-items:center;width:100%;height:auto;min-height:44px;padding:0 16px;font:400 15px/24px var(--sans);color:var(--ink)}
 .lang li button:hover{background:var(--cream)}
