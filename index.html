@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noun coffee</title>
+<meta name="description" content="감귤과 말차로 빚은 Noun coffee 제주 에디션. 정자동.">
+<link rel="icon" href="images/beans.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Jost:wght@400..600&family=Playball&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/site.js"></script>
+</head>
+<body>
+<noun-header></noun-header>
+<main id="main">
+<!-- 2 시즌 메인 -->
+<section class="hero grain"><div class="stage">
+<img class="ribbon" src="images/ribbon-hero.webp" width="2880" height="930" alt="">
+<div class="copy"><h1>A Citrus Winter<br>from Jeju</h1><p>감귤과 말차로 빚은 제주 에디션</p><a class="btn" href="menu.html#drinks">자세히 보기</a></div>
+<div class="cups">
+<figure class="cup c1 low"><figcaption>Tangerine<br>Milk Latte<span>감귤 밀크 라떼</span></figcaption><picture><img src="images/cup-milk.webp" width="522" height="558" alt="감귤 밀크 라떼"></picture></figure>
+<figure class="cup c2"><figcaption>Tangerine<br>Long Black<span>감귤 롱블랙</span></figcaption><picture><img src="images/cup-black.webp" width="522" height="558" alt="감귤 롱블랙"></picture></figure>
+<figure class="cup c3"><figcaption>Tangerine<br>Ade<span>감귤 에이드</span></figcaption><picture><img src="images/cup-ade.webp" width="522" height="558" alt="감귤 에이드"></picture></figure>
+<figure class="cup c4"><figcaption>Jeju Matcha<br>Latte<span>제주 말차 라떼</span></figcaption><picture><img src="images/cup-matcha.webp" width="522" height="558" alt="제주 말차 라떼"></picture></figure>
+<figure class="cup c5 low"><figcaption>Udo Peanut<br>Latte<span>우도 땅콩 라떼</span></figcaption><picture><img src="images/cup-peanut.webp" width="522" height="558" alt="우도 땅콩 라떼"></picture></figure>
+</div>
+</div></section>
+
+<!-- 3 공지 띠 -->
+<section aria-label="공지와 행사"><div class="strip">
+<div><b>공지사항</b><span class="t">1월 1일 휴무 안내</span><a class="round" href="news.html#notice" aria-label="공지 더 보기"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16.5"/><path stroke-width="3" d="M18 12v12M12 18h12"/></svg></a></div>
+<div><span class="t">제주 에디션 소식</span><button type="button" class="round" id="event-toggle" aria-expanded="false" aria-controls="event-panel" aria-label="행사 펼치기"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16.5"/><path stroke-width="3" d="m10 15 8 7 8-7"/></svg></button></div>
+</div>
+<div class="event" id="event-panel" hidden><ul class="wrap">
+<li><a href="menu.html#desserts"><img src="images/cake-tangerine.webp" alt=""><span><h3>감귤 케이크</h3><span class="sub">제주 감귤 크림을 켜켜이</span></span></a></li>
+<li><a href="menu.html#desserts"><img src="images/cake-matcha.webp" alt=""><span><h3>말차 팥 케이크</h3><span class="sub">진한 말차에 통팥 한 술</span></span></a></li>
+<li><a href="beans.html#jeju"><img src="images/bag-jeju.webp" alt=""><span><h3>제주 블렌드</h3><span class="sub">에디션 한정 원두 250g</span></span></a></li></ul></div></section>
+
+<!-- 4 멤버십 -->
+<section class="member grain"><div class="wrap">
+<div class="mark"><img src="images/beans.webp" width="636" height="652" alt=""><img src="images/logo-white.webp" width="792" height="336" alt="Noun coffee"></div>
+<div><h2>한 잔에 원두 한 알, <b>Noun 멤버십</b></h2><p><b>회원이세요?</b> 로그인하고 모아 둔 원두알을 확인하세요.</p><p><b>처음이세요?</b> 가입하고 첫 알을 받으세요.</p></div>
+<div class="btns"><a class="btn fill" href="membership.html#join">회원가입</a><a class="btn" href="membership.html#login">로그인</a></div>
+<div class="row2"><p>원두 <b>열 알</b>을 모으면 커피 한 잔을 드려요.</p><a class="btn" href="membership.html#gift">원두 선물하기</a></div>
+</div></section>
+
+<!-- 5 제주 블렌드 -->
+<section class="jeju grain"><div class="fix">
+<span class="big" aria-hidden="true">Jeju</span>
+<img class="wv" src="images/wave-v.svg" alt=""><img class="orchard" src="images/orchard.svg" alt=""><img class="wh" src="images/wave-h.svg" alt="">
+<div class="copy rise"><p>상큼한 감귤 향,<br>초콜릿처럼 부드러운 끝맛</p><h2>제주 블렌드 250g</h2><p class="desc">감귤과 초콜릿, 고소한 견과가 차례로 옵니다.<br>말차 디저트 곁에 두기 좋은 원두예요.<br>제주 에디션 기간에만 볶습니다.</p><a class="btn" href="beans.html#jeju">자세히 보기</a></div>
+<img class="bag" src="images/bag-jeju.webp" width="500" height="993" alt="초록 물결무늬가 흐르는 주황색 제주 블렌드 원두 백">
+</div></section>
+
+<!-- 6 프리미엄 블렌드 -->
+<section class="premium grain"><div class="fix">
+<span class="gold-logo"></span>
+<div class="copy"><h2>Premium</h2><p>RICH AROMA, SMOOTH TASTE FOR EVERY MOMENT</p><p class="yr">2026</p><a class="btn gold" href="beans.html#premium">자세히 보기</a></div>
+<img class="rib" src="images/ribbon-gold.webp" width="1120" height="640" alt="">
+<img class="bag" src="images/bag-premium.webp" width="530" height="1002" alt="금빛 프리미엄 블렌드 원두 백">
+<span class="side" aria-hidden="true">NOUN COFFEE PREMIUM</span>
+</div></section>
+
+<!-- 7 추천 메뉴 -->
+<section class="pick grain"><div class="fix">
+<img class="prop p1" src="images/tumbler.webp" alt=""><img class="prop p2" src="images/goods-bag.webp" alt="">
+<div class="copy"><h2>TASTE<br>JEJU<small>AT NOUN</small></h2><p class="lead"><b>감귤과 말차</b>로 빚은<br><b>제주 디저트</b>를 만나 보세요</p>
+<ul><li>감귤과 말차를 담은 여섯 잔, <b>음료</b></li><li>크림을 켜켜이 올린 <b>케이크</b></li><li>벽화를 옮겨 그린 <b>굿즈</b></li><li>제주의 향을 볶은 <b>원두</b></li></ul><a class="btn" href="menu.html">자세히 보기</a></div>
+<div class="shots"><a class="shot s1" href="menu.html#drinks"><img src="images/cup-ade.webp" alt="감귤 에이드. 음료 보기"></a><a class="shot s2" href="menu.html#desserts"><img src="images/cake-tangerine.webp" alt="감귤 케이크. 디저트 보기"></a><a class="shot s3" href="menu.html#goods"><img src="images/goods.webp" alt="캔버스 백과 텀블러. 굿즈 보기"></a></div>
+<img class="prop p3" src="images/cake-matcha.webp" width="670" height="880" alt="통팥을 올린 말차 케이크">
+</div></section>
+
+<!-- 8 이야기 -->
+<section class="journal"><div class="fix">
+<svg class="line" viewBox="0 0 1920 428" fill="none" stroke="#241711" aria-hidden="true"><path d="M-400 48H1010C1080 48 1110 70 1130 96M1376 348H2400M1206 402C1196 416 1190 424 1184 440"/></svg>
+<img class="mk" src="images/beans.webp" alt="">
+<div class="copy"><h2>NOUN JOURNAL</h2><p>벽화 한 장에서 시작한 카페 이야기.</p><a class="btn dark" href="story.html">자세히 보기</a></div>
+<div class="phs"><img class="ph j1" src="images/j-arch.webp" alt="벽화가 있는 아치 벽"><img class="ph j2" src="images/j-lamp.webp" alt="유리 조명"><img class="ph j3" src="images/j-bar.webp" alt="Noun coffee 로고가 빛나는 바"><img class="ph j4" src="images/j-mural.webp" alt="매장 창의 벽화"></div>
+</div></section>
+
+<!-- 9 매장: 한 곳이라 주소와 영업시간을 바로 보여 줍니다 -->
+<section class="shop"><div class="fix">
+<div class="os"><img class="o1" src="images/interior.webp" alt="테라코타 바와 유리 조명이 있는 매장 안"><img class="o2" src="images/storefront.webp" alt="해 질 녘의 매장 앞"></div>
+<img class="fall" src="images/falling-beans.svg" alt="">
+<div class="copy"><h2>정자동에서 <b>Noun coffee와 함께</b></h2><p class="lead">커피 한 잔의 여유를 가져 보세요.</p><dl class="facts"><dt>주소</dt><dd>경기 성남시 분당구 정자동</dd><dt>영업시간</dt><dd>매일 08:00~20:00</dd></dl><a class="btn dark" href="store.html#way">매장 찾기</a></div>
+<img class="icon" src="images/shopfront.svg" alt="">
+</div></section>
+</main>
+<noun-footer></noun-footer>
+</body>
+</html>
