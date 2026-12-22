@@ -50,7 +50,7 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const won = n => T(n.toLocaleString('ko-KR') + '원');
 const here = location.pathname.split('/').pop() || 'index.html';
 const lens = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg>';
-const globe = '<svg viewBox="0 0 24 24" aria-hidden="true" class="globe"><circle cx="12" cy="12" r="10"/><path d="M12 2v20M2 12h20M12 2C5.3 8.5 5.3 15.5 12 22M12 2c6.7 6.5 6.7 13.5 0 20M4.35 5.6q7.65 3.9 15.3 0M4.35 18.4q7.65-3.9 15.3 0"/></svg>';
+const globe = '<svg viewBox="0 0 24 24" aria-hidden="true" class="globe"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="5.6" ry="10"/><path d="M12 2v20M2 12h20M3.3 7.1q8.7 1.8 17.4 0M3.3 16.9q8.7-1.8 17.4 0"/></svg>';
 const langMenu = `<div class="lang"><button type="button" aria-expanded="false" aria-label="언어"><span>${globe}</span></button><ul hidden>${[['ko', '한국어'], ['en', 'English']].map(([l, n]) => `<li><button type="button" lang="${l}" data-lang="${l}"${l === LANG ? ' aria-current="true"' : ''}>${n}</button></li>`).join('')}</ul></div>`;
 
 customElements.define('noun-header', class extends HTMLElement {
