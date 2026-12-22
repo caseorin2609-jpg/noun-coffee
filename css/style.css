@@ -103,10 +103,10 @@ noun-header{position:fixed;inset:0 0 auto;z-index:20;display:block;height:var(--
 .jeju{height:578px;background:radial-gradient(60% 100% at 38% 40%,#cf5c26 0,#cf5c2600 100%),linear-gradient(115deg,#a03c14,#b84a1b 50%,#8e3210)}
 .fix{position:absolute;left:50%;top:0;width:1920px;margin-left:-960px;height:100%}
 .jeju .wv{position:absolute;left:252px;top:0;height:578px;width:116px;max-width:none}
-.jeju .wh{position:absolute;left:50%;bottom:44px;width:2700px;height:116px;max-width:none;transform:translateX(-50%)}
+.jeju .wh{position:absolute;left:50%;bottom:44px;width:4930px;height:116px;max-width:none;transform:translateX(-50%)}
 .jeju .big{position:absolute;left:398px;top:-40px;font:400 330px/1.1 var(--script);color:#e59a72;opacity:.55;transform:rotate(-6deg);letter-spacing:.02em}
 .jeju .bag{position:absolute;left:610px;top:58px;width:226px;filter:drop-shadow(26px 26px 22px rgb(50 12 0/.55))}
-.jeju .orchard{position:absolute;right:120px;bottom:157px;width:400px}
+.jeju .orchard{position:absolute;right:max(-51px,830px - 50vw);bottom:100px;width:686px;max-width:none}
 .jeju .copy{position:absolute;left:978px;top:96px;width:560px}
 .jeju .copy>p:first-child{font:600 20px/28px var(--sans);color:#ffdcc6}
 .jeju h2{font:700 36px/50px var(--sans);margin:6px 0 22px}
@@ -121,8 +121,8 @@ noun-header{position:fixed;inset:0 0 auto;z-index:20;display:block;height:var(--
 .premium .copy p{font:400 15px/24px var(--geo);letter-spacing:.06em}
 .premium .copy .yr{font-size:20px;letter-spacing:.14em;margin:10px 0 18px}
 .premium .bag{position:absolute;left:1196px;top:34px;width:178px;-webkit-box-reflect:below -6px linear-gradient(transparent 72%,rgb(0 0 0/.35));filter:drop-shadow(0 6px 14px rgb(0 0 0/.5))}
-.premium .rib{position:absolute;left:1010px;top:0;width:700px;max-width:none;-webkit-mask:linear-gradient(90deg,#000 86%,#0000);mask:linear-gradient(90deg,#000 86%,#0000)}
-.premium .side{position:absolute;left:1432px;top:52px;writing-mode:vertical-rl;transform:rotate(180deg);font:400 13px/20px var(--geo);letter-spacing:.24em;color:#c1945a}
+.premium .rib{position:absolute;left:1010px;top:0;width:1000px;max-width:none;-webkit-mask:linear-gradient(90deg,#000 91%,#0000);mask:linear-gradient(90deg,#000 91%,#0000)}
+.premium .side{position:absolute;left:1432px;top:20px;writing-mode:vertical-rl;transform:rotate(180deg);font:400 13px/20px var(--geo);letter-spacing:.24em;color:#c1945a}
 
 /* 7 제주의 맛 */
 .pick{height:800px;background:#3b3633 url(../images/basalt.webp) center/cover}
@@ -244,7 +244,7 @@ dialog .sum{margin-top:24px}
 
 /* 1280 이하: 1920 기준 구역을 비율로 줄임 */
 @media(max-width:1280px) and (min-width:961px){
-  .fix{zoom:.8}
+  .fix{zoom:.8}.jeju .orchard{right:calc(830px - 62.5vw)}
   .jeju{height:462px}.jeju .fix{height:578px}.premium{height:320px}.premium .fix{height:400px}.pick{height:640px}.pick .fix{height:800px;margin-left:-1010px}
   .journal{height:342px}.journal .fix{height:428px}.shop{height:320px}.shop .fix{height:400px}
   .fix .btn{font-size:18px;min-height:55px;min-width:150px}.jeju .copy p+p,.jeju .desc,.pick .copy li,.facts{font-size:18px;line-height:28px}.facts{grid-template-columns:88px minmax(0,1fr)}.shop .copy{top:64px}.premium .copy{top:44px}
@@ -265,9 +265,9 @@ dialog .sum{margin-top:24px}
   .jeju,.premium,.pick,.journal,.shop{height:auto}
   .jeju .copy,.premium .copy,.pick .copy,.journal .copy,.shop .copy{position:relative;inset:auto;width:auto;padding-inline:20px;max-width:640px;margin-inline:auto}
   .jeju{padding-block:56px 0}.jeju .big{left:-6px;top:4px;font-size:150px;z-index:-1}.jeju .wv{left:auto;right:16px;z-index:-1;height:100%;object-fit:cover;opacity:.0}
-  .jeju .copy{padding-top:96px}.jeju .bag{position:relative;inset:auto;margin:24px auto 40px;width:210px;z-index:1}.jeju .wh{bottom:52px}.jeju .orchard{right:-60px;bottom:166px;width:260px;opacity:.7}
+  .jeju .copy{padding-top:96px}.jeju .bag{position:relative;inset:auto;margin:24px auto 40px;width:210px;z-index:1}.jeju .wh{bottom:52px}.jeju .orchard{right:-98px;bottom:129px;width:446px;opacity:.7}
   .premium{padding-block:48px 56px}.premium .gold-logo{position:relative;inset:auto;margin:0 auto 12px;width:130px;height:56px}.premium h2{font-size:62px}
-  .premium .bag{position:relative;inset:auto;margin:40px auto 0;width:180px}.premium .rib{left:50%;top:auto;bottom:0;margin-left:-300px;width:640px}.premium .side{display:none}
+  .premium .bag{position:relative;inset:auto;margin:40px auto 0;width:180px}.premium .rib{left:50%;top:auto;bottom:0;margin-left:-300px;width:914px;-webkit-mask:linear-gradient(#0000,#000 22%);mask:linear-gradient(#0000,#000 22%)}.premium .side{display:none}
   .pick{padding-block:64px 0}.pick .copy{text-align:center}.pick h2{font-size:60px;line-height:62px}.pick h2 small{font-size:33px;line-height:44px}
   .pick .p1,.pick .p2,.pick .p4,.pick .p5{display:none}.pick .p3{position:relative;inset:auto;display:block;width:260px;margin:36px auto -70px}
   .shots{display:flex;justify-content:center;padding:56px 0 0}.shot{position:relative;inset:auto;border-width:6px;flex:none}
